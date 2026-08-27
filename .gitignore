@@ -16,3 +16,4 @@ $RECYCLE.BIN/
 *.tmp
 *.log
 .DS_Store
+.agents/
