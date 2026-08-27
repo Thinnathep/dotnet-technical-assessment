@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="JuniorAssessment/JuniorAssessment.csproj" />
+  <Project Path="JuniorAssessment.Tests/JuniorAssessment.Tests.csproj" />
+</Solution>
