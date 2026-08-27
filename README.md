@@ -1,9 +1,9 @@
 # 🏆 .NET 10 Technical Assessment — Solution & Documentation
 
-> **ผู้จัดทำ:** คุณจิรวัฒน์ (Jirawat)  
-> **ตำแหน่ง:** .NET Backend Developer  
+> **Role:** .NET Backend Developer Candidate  
 > **Framework:** .NET 10.0 (C# 14 / ASP.NET Core Web API)  
 > **Database:** Entity Framework Core (In-Memory Database)  
+> **Test Framework:** xUnit (100% Automated Unit Test Suite)  
 
 ---
 
@@ -169,16 +169,22 @@ dotnet run
 
 ### 3. ทดสอบผ่าน cURL หรือ Postman
 ```bash
-# ทดสอบ Task 1
+# ทดสอบ Task 1 (GET Products with Categories)
 curl -X GET https://localhost:7082/api/product -k
 
-# ทดสอบ Task 2
+# ทดสอบ Task 2 (POST Duplicate with Custom Sort)
 curl -X POST https://localhost:7082/api/duplicate \
      -H "Content-Type: application/json" \
      -d '{"p1": "A,B,1,2,1,AA,3,5,BB,4,2,4,AA,B"}' -k
 
-# ทดสอบ Task 3
+# ทดสอบ Task 3 (GET External API Wrapper)
 curl -X GET https://localhost:7082/api/externalapi -k
+```
+
+### 4. รันชุดทดสอบอัตโนมัติ (xUnit Unit Tests)
+```bash
+# รัน Unit Tests ทั้งหมดใน Solution (6 Passed 100%)
+dotnet test
 ```
 
 ---
